@@ -1,0 +1,58 @@
+# Core Framework
+fastapi>=0.128.0
+uvicorn[standard]>=0.40.0
+python-multipart>=0.0.21
+pydantic>=2.12.0
+pydantic-settings>=2.12.0
+starlette>=0.40.0,<0.51.0
+annotated-doc>=0.0.4
+
+# ML/AI Dependencies - High Quality Models
+torch>=2.1.0
+torchvision>=0.16.0
+diffusers>=0.36.0
+transformers>=4.57.0
+accelerate>=1.12.0
+peft>=0.18.0
+safetensors>=0.7.0
+huggingface-hub>=0.34.0,<1.0
+
+# Image Processing
+pillow>=10.2.0
+opencv-python-headless>=4.9.0
+numpy>=2.2.0,<2.3.0
+
+# Configuration & Environment
+python-dotenv>=1.2.0
+pyyaml>=6.0.0
+
+# Logging & Monitoring
+loguru>=0.7.3
+python-json-logger>=4.0.0
+win32-setctime>=1.2.0; sys_platform == "win32"
+
+# API Documentation
+python-jose[cryptography]>=3.5.0
+
+# Utilities
+httpx>=0.28.0
+aiofiles>=25.1.0
+tqdm>=4.67.0
+requests>=2.32.0
+packaging>=25.0
+psutil>=7.2.0
+regex>=2026.1.0
+tokenizers>=0.22.0,<=0.23.0
+importlib-metadata>=8.7.0
+click>=8.3.0
+
+# Testing (development)
+pytest>=9.0.0
+pytest-asyncio>=1.3.0
+pytest-cov>=7.0.0
+
+# Code Quality (development)
+black>=25.1.0
+isort>=7.0.0
+mypy>=1.19.0
+ruff>=0.14.0
